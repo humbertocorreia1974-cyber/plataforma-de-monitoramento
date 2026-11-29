@@ -10,8 +10,16 @@ const body = Work_Sans({ subsets: ["latin"], weight: ["400","700"], variable: "-
 const display = Outfit({ subsets: ["latin"], weight: ["400","700"], variable: "--font-display", display: "swap" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXTAUTH_URL?.replace(/\/$/, "") || "https://plataforma-de-monitoramento.apps.jgnext.com"),
   title: "Plataforma de Monitoramento",
-  description: "Base full-stack: Next.js App Router + NextAuth + Prisma + Stripe.",
+  description: "Plataforma de monitoramento de segurança eletrônica com IA: câmeras, eventos, incidentes, contratos e alertas em um só lugar.",
+  openGraph: {
+    title: "Plataforma de Monitoramento",
+    description: "Câmeras, eventos, incidentes e contratos de segurança eletrônica em um só lugar.",
+    images: [{ url: "/og-image.png" }],
+    type: "website",
+  },
+  twitter: { card: "summary_large_image", images: ["/og-image.png"] },
 };
 
 export const viewport = { width: 'device-width', initialScale: 1, maximumScale: 5 };
