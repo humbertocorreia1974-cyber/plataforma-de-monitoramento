@@ -6,22 +6,23 @@
   --font-sans: "Work Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-display: "Outfit", var(--font-sans);
 
-  --bg: 210 40% 98%;
-  --surface: 0 0% 100%;
-  --surface-2: 214 45% 95%;
-  --border: 214 32% 91%;
-  --fg: 217 33% 17%;
-  --fg-muted: 215 19% 40%;
-  --brand: 221 83% 53%;
-  --brand-fg: 0 0% 100%;
-  --accent: 199 89% 48%;
-  --accent-fg: 0 0% 100%;
-  --danger: 0 84% 48%;
-  --danger-fg: 0 0% 100%;
-  --warning: 32 95% 44%;
-  --warning-fg: 0 0% 100%;
-  --success: 142 71% 35%;
-  --success-fg: 0 0% 100%;
+  /* 29/11: tema "sala de controle" também nas telas internas (igual à landing) */
+  --bg: 222 47% 4.5%;
+  --surface: 218 33% 9%;
+  --surface-2: 217 28% 13%;
+  --border: 217 20% 21%;
+  --fg: 210 40% 96%;
+  --fg-muted: 215 18% 70%;
+  --brand: 173 80% 45%;
+  --brand-fg: 222 47% 5%;
+  --accent: 188 90% 52%;
+  --accent-fg: 222 47% 5%;
+  --danger: 0 86% 66%;
+  --danger-fg: 222 47% 5%;
+  --warning: 38 92% 56%;
+  --warning-fg: 222 47% 5%;
+  --success: 152 65% 50%;
+  --success-fg: 222 47% 5%;
   --radius: 0.7rem;
 }
 
@@ -31,7 +32,7 @@
   }
   html {
     scroll-behavior: smooth;
-    color-scheme: light;
+    color-scheme: dark;
   }
   body {
     background-color: hsl(var(--bg));

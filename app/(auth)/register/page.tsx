@@ -42,10 +42,10 @@ export default function RegisterPage() {
   return (
     <div className="grid min-h-screen lg:grid-cols-2">
       {/* painel de marca */}
-      <div className="relative hidden overflow-hidden bg-brand text-brand-fg lg:flex lg:flex-col lg:justify-between lg:p-12">
+      <div className="relative hidden overflow-hidden border-r border-border bg-surface text-fg lg:flex lg:flex-col lg:justify-between lg:p-12">
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-30 [background:radial-gradient(40rem_30rem_at_20%_10%,hsl(var(--brand-fg)/0.18),transparent_60%),radial-gradient(30rem_24rem_at_90%_90%,hsl(var(--brand-fg)/0.12),transparent_60%)]"
+          className="pointer-events-none absolute inset-0 [background:radial-gradient(40rem_30rem_at_20%_10%,hsl(var(--brand)/0.30),transparent_60%),radial-gradient(30rem_24rem_at_90%_90%,hsl(var(--accent)/0.18),transparent_60%)]"
         />
         <Link href="/" className="relative text-lg font-semibold tracking-tight">
           Plataforma de Monitoramento
@@ -54,11 +54,11 @@ export default function RegisterPage() {
           <h2 className="max-w-sm text-3xl font-semibold leading-tight tracking-tight">
             Monitoramento e resposta a incidentes, num só painel.
           </h2>
-          <p className="mt-3 max-w-sm text-brand-fg/75">
+          <p className="mt-3 max-w-sm text-fg-muted">
             Crie sua conta e comece a acompanhar sites, câmeras e ordens de serviço.
           </p>
         </div>
-        <p className="relative text-sm text-brand-fg/60">© {new Date().getFullYear()}</p>
+        <p className="relative text-sm text-fg-muted">© {new Date().getFullYear()}</p>
       </div>
 
       {/* formulário */}

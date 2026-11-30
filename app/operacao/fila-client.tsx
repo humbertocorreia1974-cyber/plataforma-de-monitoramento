@@ -23,7 +23,7 @@ export type EventoFila = {
 
 function statusTone(status: string) {
   if (status === 'escalado') return 'bg-danger/90 text-danger-fg';
-  if (status === 'descartado') return 'bg-fg-muted/80 text-white';
+  if (status === 'descartado') return 'bg-surface-2 text-fg';
   if (status === 'classificado') return 'bg-brand/90 text-brand-fg';
   return 'bg-black/60 text-white';
 }
