@@ -1,4 +1,5 @@
 import { JgnextAssistant } from "@/components/jgnext-assistant";
+import { A11yPolish } from '@/components/a11y-polish';
 import CookieConsent from '@/components/cookie-consent';
 import { AppNav } from "@/components/app-nav";
 import type { Metadata } from "next";
@@ -32,6 +33,7 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={`${body.variable} ${display.variable}`}>
       <body className="min-h-screen font-sans antialiased">
+        <A11yPolish />
         <Providers><AppNav />{children}</Providers>
               <JgnextAssistant />
         <CookieConsent />
