@@ -6,7 +6,7 @@ import { signOut } from 'next-auth/react';
 import { useEffect, useRef, useState } from 'react';
 
 const PRIMARY_LINKS = [{"href":"/clientes","label":"Clientes"},{"href":"/sites","label":"Sites"},{"href":"/cameras","label":"Câmeras"},{"href":"/operacao","label":"Operação"}];
-const MORE_LINKS = [{"href":"/detection-rules","label":"Detection Rules"},{"href":"/motion-prefilter","label":"Motion Prefilter"},{"href":"/contratos","label":"Contratos"},{"href":"/estoque","label":"Estoque"}];
+const MORE_LINKS = [{"href":"/detection-rules","label":"Detection Rules"},{"href":"/motion-prefilter","label":"Motion Prefilter"},{"href":"/relatorios","label":"Relatórios"},{"href":"/contratos","label":"Contratos"},{"href":"/estoque","label":"Estoque"}];
 const HIDE = [/^\/$/, /^\/login/, /^\/register/, /^\/redefinir-senha/, /^\/esqueci-senha/, /^\/recuperar/, /^\/termos/, /^\/privacidade/, /^\/cookies/, /^\/verificar/];
 
 export function AppNav() {

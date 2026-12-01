@@ -4,6 +4,7 @@ import Link from "next/link";
 import { authOptions } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { Card, CardTitle, CardBody } from "@/components/ui/card";
+import { DashboardOverview } from "@/components/dashboard-overview";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Painel · Plataforma de Monitoramento" };
@@ -20,7 +21,13 @@ export default async function DashboardPage() {
     <main className="mx-auto max-w-5xl px-6 py-12">
       <h1 className="text-2xl font-semibold tracking-tight">Olá, {user?.name ?? user?.email}</h1>
       <p className="mt-1 text-sm text-fg-muted">Bem-vindo de volta ao Plataforma de Monitoramento.</p>
-      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {atalhos.length > 0 && (
+        <div className="mt-8">
+          <DashboardOverview />
+        </div>
+      )}
+      <h2 className="mt-10 text-sm font-semibold uppercase tracking-wide text-fg-muted">Acessos rápidos</h2>
+      <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {atalhos.map((a) => (
           <Link key={a.href} href={a.href}>
             <Card className="h-full transition-transform hover:-translate-y-1">
