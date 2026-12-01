@@ -31,7 +31,7 @@ export function AppNav() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-surface/80 backdrop-blur">
       <nav className="mx-auto flex h-14 max-w-6xl items-center gap-1 px-4">
-        <Link href="/dashboard" className="mr-2 shrink-0 font-semibold tracking-tight">Plataforma de Monitoramento</Link>
+        <Link href="/dashboard" className="mr-2 max-w-[8.5rem] shrink-0 truncate font-semibold tracking-tight sm:max-w-none">Plataforma de Monitoramento</Link>
         <div className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto">
           {PRIMARY_LINKS.map((l) => {
             const active = pathname === l.href || pathname.startsWith(l.href + '/');
