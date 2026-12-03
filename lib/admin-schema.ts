@@ -34,7 +34,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "name",
-        "label": "Name",
+        "label": "Nome",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -43,7 +43,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "email",
-        "label": "Email",
+        "label": "E-mail",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -77,7 +77,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "name",
-        "label": "Name",
+        "label": "Nome",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -86,7 +86,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "ownerId",
-        "label": "Owner",
+        "label": "Dono",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -96,7 +96,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -108,7 +108,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Client": {
     "name": "Client",
     "delegate": "client",
-    "label": "Clients",
+    "label": "Clientes",
     "idField": "id",
     "idKind": "string",
     "labelField": "name",
@@ -140,7 +140,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "name",
-        "label": "Name",
+        "label": "Nome",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -149,7 +149,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "document",
-        "label": "Document",
+        "label": "Documento",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -185,7 +185,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "address",
-        "label": "Address",
+        "label": "Endereço",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -194,7 +194,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "city",
-        "label": "City",
+        "label": "Cidade",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -203,7 +203,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "state",
-        "label": "State",
+        "label": "Estado",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -212,7 +212,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "zipCode",
-        "label": "Zip code",
+        "label": "CEP",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -231,7 +231,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "notes",
-        "label": "Notes",
+        "label": "Observações",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -241,7 +241,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -250,7 +250,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -262,7 +262,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Site": {
     "name": "Site",
     "delegate": "site",
-    "label": "Sites",
+    "label": "Locais",
     "idField": "id",
     "idKind": "string",
     "labelField": "name",
@@ -294,7 +294,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "clientId",
-        "label": "Client",
+        "label": "Cliente",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -304,7 +304,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "name",
-        "label": "Name",
+        "label": "Nome",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -313,7 +313,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "code",
-        "label": "Code",
+        "label": "Código",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -322,7 +322,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "address",
-        "label": "Address",
+        "label": "Endereço",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -331,7 +331,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "city",
-        "label": "City",
+        "label": "Cidade",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -340,7 +340,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "state",
-        "label": "State",
+        "label": "Estado",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -349,7 +349,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "zipCode",
-        "label": "Zip code",
+        "label": "CEP",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -396,7 +396,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -405,7 +405,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -417,7 +417,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "SiteOperator": {
     "name": "SiteOperator",
     "delegate": "siteOperator",
-    "label": "Site operators",
+    "label": "Operadores dos locais",
     "idField": "id",
     "idKind": "string",
     "labelField": "siteId",
@@ -440,7 +440,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -450,7 +450,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "userId",
-        "label": "User",
+        "label": "Usuário",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -481,7 +481,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Camera": {
     "name": "Camera",
     "delegate": "camera",
-    "label": "Cameras",
+    "label": "Câmeras",
     "idField": "id",
     "idKind": "string",
     "labelField": "name",
@@ -515,7 +515,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -525,7 +525,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "name",
-        "label": "Name",
+        "label": "Nome",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -534,7 +534,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "code",
-        "label": "Code",
+        "label": "Código",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -552,7 +552,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "model",
-        "label": "Model",
+        "label": "Modelo",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -561,7 +561,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "serialNumber",
-        "label": "Serial number",
+        "label": "Número de série",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -607,7 +607,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "healthStatus",
-        "label": "Health situação",
+        "label": "Situação de saúde",
         "kind": "text",
         "optional": false,
         "required": false,
@@ -626,7 +626,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -635,7 +635,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -644,7 +644,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "inventoryItemId",
-        "label": "Inventory item",
+        "label": "Item de estoque",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -657,7 +657,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Sensor": {
     "name": "Sensor",
     "delegate": "sensor",
-    "label": "Sensors",
+    "label": "Sensores",
     "idField": "id",
     "idKind": "string",
     "labelField": "name",
@@ -686,7 +686,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -696,7 +696,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "name",
-        "label": "Name",
+        "label": "Nome",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -705,7 +705,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "type",
-        "label": "Type",
+        "label": "Tipo",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -714,7 +714,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "serialNumber",
-        "label": "Serial number",
+        "label": "Número de série",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -751,7 +751,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -760,7 +760,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -769,7 +769,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "inventoryItemId",
-        "label": "Inventory item",
+        "label": "Item de estoque",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -782,7 +782,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "DetectionRule": {
     "name": "DetectionRule",
     "delegate": "detectionRule",
-    "label": "Detection rules",
+    "label": "Regras de detecção",
     "idField": "id",
     "idKind": "string",
     "labelField": "name",
@@ -814,7 +814,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "cameraId",
-        "label": "Camera",
+        "label": "Câmera",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -824,7 +824,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "name",
-        "label": "Name",
+        "label": "Nome",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -852,7 +852,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "scheduleStart",
-        "label": "Schedule start",
+        "label": "Início de horário",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -861,7 +861,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "scheduleEnd",
-        "label": "Schedule end",
+        "label": "Fim de horário",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -918,7 +918,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -927,7 +927,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -980,7 +980,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -990,7 +990,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "cameraId",
-        "label": "Camera",
+        "label": "Câmera",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1010,7 +1010,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "detectionRuleId",
-        "label": "Detection rule",
+        "label": "Regra de detecção",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1159,7 +1159,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "incidentId",
-        "label": "Incident",
+        "label": "Incidente",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1169,7 +1169,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -1178,7 +1178,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -1190,7 +1190,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Incident": {
     "name": "Incident",
     "delegate": "incident",
-    "label": "Incidents",
+    "label": "Incidentes",
     "idField": "id",
     "idKind": "string",
     "labelField": "title",
@@ -1223,7 +1223,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "clientId",
-        "label": "Client",
+        "label": "Cliente",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1233,7 +1233,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1243,7 +1243,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "cameraId",
-        "label": "Camera",
+        "label": "Câmera",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1253,7 +1253,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "title",
-        "label": "Title",
+        "label": "Título",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1262,7 +1262,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "description",
-        "label": "Description",
+        "label": "Descrição",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1340,7 +1340,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -1349,7 +1349,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -1361,7 +1361,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Operator": {
     "name": "Operator",
     "delegate": "operator",
-    "label": "Operators",
+    "label": "Operadores",
     "idField": "id",
     "idKind": "string",
     "labelField": "userId",
@@ -1385,7 +1385,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "userId",
-        "label": "User",
+        "label": "Usuário",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1404,7 +1404,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "active",
-        "label": "Active",
+        "label": "Ativo",
         "kind": "bool",
         "optional": false,
         "required": false,
@@ -1414,7 +1414,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -1423,7 +1423,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -1435,7 +1435,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Technician": {
     "name": "Technician",
     "delegate": "technician",
-    "label": "Technicians",
+    "label": "Técnicos",
     "idField": "id",
     "idKind": "string",
     "labelField": "userId",
@@ -1461,7 +1461,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "userId",
-        "label": "User",
+        "label": "Usuário",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1471,7 +1471,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "phone",
-        "label": "Phone",
+        "label": "Telefone",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1480,7 +1480,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "specialty",
-        "label": "Specialty",
+        "label": "Especialidade",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1489,7 +1489,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "region",
-        "label": "Region",
+        "label": "Região",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1498,7 +1498,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "active",
-        "label": "Active",
+        "label": "Ativo",
         "kind": "bool",
         "optional": false,
         "required": false,
@@ -1508,7 +1508,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -1517,7 +1517,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -1529,7 +1529,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "ServiceOrder": {
     "name": "ServiceOrder",
     "delegate": "serviceOrder",
-    "label": "Service orders",
+    "label": "Ordens de serviço",
     "idField": "id",
     "idKind": "string",
     "labelField": "title",
@@ -1571,7 +1571,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "code",
-        "label": "Code",
+        "label": "Código",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1580,7 +1580,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "clientId",
-        "label": "Client",
+        "label": "Cliente",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1590,7 +1590,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1600,7 +1600,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "incidentId",
-        "label": "Incident",
+        "label": "Incidente",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1610,7 +1610,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "title",
-        "label": "Title",
+        "label": "Título",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1619,7 +1619,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "description",
-        "label": "Description",
+        "label": "Descrição",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1629,7 +1629,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "priority",
-        "label": "Priority",
+        "label": "Prioridade",
         "kind": "text",
         "optional": false,
         "required": false,
@@ -1649,7 +1649,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "technicianId",
-        "label": "Technician",
+        "label": "Técnico",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1669,7 +1669,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "scheduledAt",
-        "label": "Scheduled at",
+        "label": "Agendado em",
         "kind": "datetime",
         "optional": true,
         "required": false,
@@ -1759,7 +1759,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "notes",
-        "label": "Notes",
+        "label": "Observações",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1769,7 +1769,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -1778,7 +1778,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -1790,7 +1790,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "InventoryItem": {
     "name": "InventoryItem",
     "delegate": "inventoryItem",
-    "label": "Inventory items",
+    "label": "Itens do estoque",
     "idField": "id",
     "idKind": "string",
     "labelField": "serialNumber",
@@ -1827,7 +1827,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "serialNumber",
-        "label": "Serial number",
+        "label": "Número de série",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1836,7 +1836,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "type",
-        "label": "Type",
+        "label": "Tipo",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -1854,7 +1854,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "model",
-        "label": "Model",
+        "label": "Modelo",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1883,7 +1883,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "clientId",
-        "label": "Client",
+        "label": "Cliente",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1893,7 +1893,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1903,7 +1903,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "cameraId",
-        "label": "Camera",
+        "label": "Câmera",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1968,7 +1968,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "notes",
-        "label": "Notes",
+        "label": "Observações",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -1978,7 +1978,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -1987,7 +1987,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -1999,7 +1999,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "InventoryItemAssignment": {
     "name": "InventoryItemAssignment",
     "delegate": "inventoryItemAssignment",
-    "label": "Inventory item assignments",
+    "label": "Atribuições de itens do estoque",
     "idField": "id",
     "idKind": "string",
     "labelField": "inventoryItemId",
@@ -2025,7 +2025,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "inventoryItemId",
-        "label": "Inventory item",
+        "label": "Item de estoque",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -2035,7 +2035,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "clientId",
-        "label": "Client",
+        "label": "Cliente",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -2045,7 +2045,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -2073,7 +2073,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "reason",
-        "label": "Reason",
+        "label": "Motivo",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -2082,7 +2082,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -2094,7 +2094,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "InventoryItemMaintenance": {
     "name": "InventoryItemMaintenance",
     "delegate": "inventoryItemMaintenance",
-    "label": "Inventory item maintenances",
+    "label": "Manutenções de itens do estoque",
     "idField": "id",
     "idKind": "string",
     "labelField": "description",
@@ -2119,7 +2119,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "inventoryItemId",
-        "label": "Inventory item",
+        "label": "Item de estoque",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -2138,7 +2138,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "description",
-        "label": "Description",
+        "label": "Descrição",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -2148,7 +2148,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "cost",
-        "label": "Cost",
+        "label": "Custo",
         "kind": "decimal",
         "optional": true,
         "required": false,
@@ -2167,7 +2167,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -2179,7 +2179,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Contract": {
     "name": "Contract",
     "delegate": "contract",
-    "label": "Contracts",
+    "label": "Contratos",
     "idField": "id",
     "idKind": "string",
     "labelField": "title",
@@ -2212,7 +2212,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "code",
-        "label": "Code",
+        "label": "Código",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -2221,7 +2221,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "clientId",
-        "label": "Client",
+        "label": "Cliente",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -2231,7 +2231,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "siteId",
-        "label": "Site",
+        "label": "Local",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -2241,7 +2241,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "title",
-        "label": "Title",
+        "label": "Título",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -2250,7 +2250,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "description",
-        "label": "Description",
+        "label": "Descrição",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -2279,7 +2279,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "startDate",
-        "label": "Start date",
+        "label": "Data de início",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -2288,7 +2288,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "endDate",
-        "label": "End date",
+        "label": "Data de fim",
         "kind": "datetime",
         "optional": true,
         "required": false,
@@ -2316,7 +2316,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "documentUrl",
-        "label": "Document url",
+        "label": "Link de documento",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -2325,7 +2325,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -2334,7 +2334,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
@@ -2346,7 +2346,7 @@ export const MODELS: Record<string, ModelMeta> = {
   "Subscription": {
     "name": "Subscription",
     "delegate": "subscription",
-    "label": "Subscriptions",
+    "label": "Assinaturas",
     "idField": "id",
     "idKind": "string",
     "labelField": "clientId",
@@ -2378,7 +2378,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "clientId",
-        "label": "Client",
+        "label": "Cliente",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -2388,7 +2388,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "contractId",
-        "label": "Contract",
+        "label": "Contrato",
         "kind": "text",
         "optional": true,
         "required": false,
@@ -2398,7 +2398,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "plan",
-        "label": "Plan",
+        "label": "Plano",
         "kind": "text",
         "optional": false,
         "required": true,
@@ -2482,7 +2482,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "createdAt",
-        "label": "Created at",
+        "label": "Criado em",
         "kind": "datetime",
         "optional": false,
         "required": false,
@@ -2491,7 +2491,7 @@ export const MODELS: Record<string, ModelMeta> = {
       },
       {
         "name": "updatedAt",
-        "label": "Updated at",
+        "label": "Atualizado em",
         "kind": "datetime",
         "optional": false,
         "required": true,
