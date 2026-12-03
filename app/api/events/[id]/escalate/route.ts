@@ -4,6 +4,7 @@ import { authOptions } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { sendEmail } from '@/lib/email';
 import { sendPushToUsers } from '@/lib/webpush';
+import { allowedSiteIds, siteAllowed } from '@/lib/rbac';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,6 +17,10 @@ export async function POST(
   const session = await getServerSession(authOptions);
   if (!session?.user?.id) {
     return NextResponse.json({ error: 'Não autenticado' }, { status: 401 });
+  }
+  const escalateRole = (session.user as { role?: string }).role ?? 'user';
+  if (!['admin', 'operador'].includes(escalateRole)) {
+    return NextResponse.json({ error: 'Sem permissão' }, { status: 403 });
   }
   const { id } = await params;
   const body = await request.json().catch(() => ({}));
@@ -35,6 +40,11 @@ export async function POST(
     include: { site: { select: { id: true, name: true, clientId: true } } },
   });
   if (!ev) return NextResponse.json({ error: 'Evento não encontrado' }, { status: 404 });
+  const escalateAllowed = await allowedSiteIds(session.user.id as string, escalateRole as any);
+  if (!siteAllowed(escalateAllowed, ev.siteId)) return NextResponse.json({ error: 'Sem acesso a este evento' }, { status: 403 });
+  if (ev.status === 'escalado' || ev.status === 'descartado') {
+    return NextResponse.json({ error: 'Este evento já foi encerrado' }, { status: 409 });
+  }
 
   const ip = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? null;
   const userAgent = request.headers.get('user-agent') ?? null;
@@ -66,7 +76,7 @@ export async function POST(
   await prisma.auditLog.create({
     data: {
       actorId: session.user.id,
-      actorRole: session.user.role ?? null,
+      actorRole: escalateRole,
       action: 'escalate',
       entityType: 'Event',
       entityId: id,
